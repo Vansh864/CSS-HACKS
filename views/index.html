@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Issue Manager</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Issue Management</h1>
+        <p>Report issues in hostels, mess, or classrooms instantly.</p>
+    </header>
+
+    <main class="container">
+        <section class="form-card">
+            <h2>Submit a Complaint</h2>
+            <form id="issueForm">
+                <label for="category">Category</label>
+                <select id="category" required>
+                    <option value="Hostel">Hostel</option>
+                    <option value="Mess">Mess Food/Hygiene</option>
+                    <option value="Infrastructure">Classroom/Infrastructure</option>
+                    <option value="Wifi">Internet/Wifi</option>
+                </select>
+
+                <label for="description">Description</label>
+                <textarea id="description" placeholder="Describe the issue in detail..." required></textarea>
+
+                <button type="submit" id="submitBtn">Raise Complaint</button>
+            </form>
+        </section>
+
+        <section class="status-section">
+            <h2>Track Your Issues</h2>
+            <div id="issueList">
+                <p>Loading complaints...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="/script.js"></script>
+</body>
+</html>
