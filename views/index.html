@@ -12,8 +12,15 @@
         <p>Report issues in hostels, mess, or classrooms instantly.</p>
     </header>
 
-    <main class="container">
-        <section class="form-card">
+    <main class="container page-grid">
+        <div class="role-selector">
+            <label>View as:</label>
+            <select id="roleSelector">
+                <option value="student">Student</option>
+                <option value="admin">Admin (Mess Warden)</option>
+            </select>
+        </div>
+        <section class="form-card card">
             <h2>Submit a Complaint</h2>
             <form id="issueForm">
                 <label for="category">Category</label>
@@ -31,7 +38,7 @@
             </form>
         </section>
 
-        <section class="status-section">
+        <section class="status-section card">
             <h2>Track Your Issues</h2>
             <div id="issueList">
                 <p>Loading complaints...</p>
